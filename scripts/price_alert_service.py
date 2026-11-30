@@ -38,7 +38,9 @@ TENCENT_MONITOR_VERSION = "2018-07-24"
 MAX_RULES = 30
 MAX_EVENTS = 300
 ALERT_SESSION_COOKIE = "__Host-hype_alert_session"
-SUPPORTED_ASSETS = ("HYPE", "ETH", "BTC")
+SUPPORTED_ASSETS = ("HYPE", "ETH", "BTC", "SKHYNIX")
+BASE_ASSETS = ("HYPE", "ETH", "BTC")
+HIP3_ASSET_MARKETS = {"SKHYNIX": ("xyz", "SKHX")}
 
 
 def utc_now_iso(timestamp: float | None = None) -> str:
@@ -73,13 +75,35 @@ def fetch_mark_prices() -> dict[str, float]:
     prices: dict[str, float] = {}
     for index, asset in enumerate(universe):
         symbol = str(asset.get("name", "")).upper()
-        if symbol in SUPPORTED_ASSETS and index < len(contexts):
+        if symbol in BASE_ASSETS and index < len(contexts):
             price = float(contexts[index]["markPx"])
             if price > 0:
                 prices[symbol] = price
-    missing = [symbol for symbol in SUPPORTED_ASSETS if symbol not in prices]
+    missing = [symbol for symbol in BASE_ASSETS if symbol not in prices]
     if missing:
         raise RuntimeError(f"Mark price is missing from Hyperliquid: {', '.join(missing)}")
+
+    # HIP-3 markets live in their perp DEX namespace. SKHYNIX-USDC is xyz:SKHX.
+    for display_symbol, (dex, market_symbol) in HIP3_ASSET_MARKETS.items():
+        market_payload = post_json(
+            HYPERLIQUID_API_URL,
+            {"type": "metaAndAssetCtxs", "dex": dex},
+        )
+        if not isinstance(market_payload, list) or len(market_payload) < 2:
+            raise RuntimeError(f"Hyperliquid returned an unexpected {dex} market payload")
+        market_universe = market_payload[0].get("universe", [])
+        market_contexts = market_payload[1]
+        index = next(
+            (i for i, asset in enumerate(market_universe)
+             if str(asset.get("name", "")).upper() == market_symbol),
+            None,
+        )
+        if index is None or index >= len(market_contexts):
+            raise RuntimeError(f"Mark price is missing from Hyperliquid: {dex}:{market_symbol}")
+        price = float(market_contexts[index]["markPx"])
+        if price <= 0:
+            raise RuntimeError(f"Invalid mark price from Hyperliquid: {dex}:{market_symbol}")
+        prices[display_symbol] = price
     return prices
 
 

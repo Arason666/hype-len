@@ -2,51 +2,6 @@
   "funding_history": [
     {
       "funding_rate": 1.25e-05,
-      "premium": 0.0002130527,
-      "time": 1780452000062
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0001075404,
-      "time": 1780455600014
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0002766907,
-      "time": 1780459200013
-    },
-    {
-      "funding_rate": 3.00831e-05,
-      "premium": 0.0007406651,
-      "time": 1780462800067
-    },
-    {
-      "funding_rate": 4.77547e-05,
-      "premium": 0.0008820377,
-      "time": 1780466400063
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0001784822,
-      "time": 1780470000027
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 5.06906e-05,
-      "time": 1780473600040
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": -0.000332201,
-      "time": 1780477200040
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.000120896,
-      "time": 1780480800062
-    },
-    {
-      "funding_rate": 1.25e-05,
       "premium": 0.0004211651,
       "time": 1780484400013
     },
@@ -21599,38 +21554,58 @@
       "funding_rate": 1.25e-05,
       "premium": 0.000108108,
       "time": 1796000400038
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -0.0003253389,
+      "time": 1796004000035
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -4.91192e-05,
+      "time": 1796007600006
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0003376762,
+      "time": 1796011200018
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0001777671,
+      "time": 1796014800060
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 9.56405e-05,
+      "time": 1796018400048
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0001038993,
+      "time": 1796022000035
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0002206578,
+      "time": 1796025600013
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0001324851,
+      "time": 1796029200031
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": 0.0001767453,
+      "time": 1796032800009
     }
   ],
   "funding_retention_days": 180,
-  "generated_at": "2026-11-30T01:17:22Z",
+  "generated_at": "2026-11-30T10:06:05Z",
   "snapshot_interval_minutes": 15,
   "snapshot_retention_days": 60,
   "snapshots": [
-    {
-      "day_notional_volume": 861245163.0247301,
-      "funding": 1.25e-05,
-      "impact_ask": 89.033,
-      "impact_bid": 89.032,
-      "mark_price": 89.03,
-      "mid_price": 89.0325,
-      "open_interest": 21242852.360000003,
-      "oracle_price": 89.0375,
-      "order_book": {
-        "ask_notional_top10": 25675.76,
-        "bid_notional_top10": 80162.77,
-        "imbalance": 0.514813,
-        "spread_bps": 0.1123
-      },
-      "premium": -5.05405e-05,
-      "recent_flow": {
-        "buy_notional": 231.48,
-        "buy_share": 0.283841,
-        "latest_trade_time": 1790833581034,
-        "sell_notional": 584.05,
-        "trade_count": 10
-      },
-      "time": 1790833500000
-    },
     {
       "day_notional_volume": 895274917.6108997,
       "funding": 1.7049e-06,
@@ -28280,6 +28255,31 @@
         "trade_count": 10
       },
       "time": 1796001300000
+    },
+    {
+      "day_notional_volume": 495617145.96774036,
+      "funding": 1.25e-05,
+      "impact_ask": 66.3279,
+      "impact_bid": 66.3156,
+      "mark_price": 66.3356,
+      "mid_price": 66.3195,
+      "open_interest": 19081593.28,
+      "oracle_price": 66.3202,
+      "order_book": {
+        "ask_notional_top10": 47680.93,
+        "bid_notional_top10": 10264.31,
+        "imbalance": -0.645724,
+        "spread_bps": 0.6032
+      },
+      "premium": 0.0,
+      "recent_flow": {
+        "buy_notional": 4458.37,
+        "buy_share": 0.990858,
+        "latest_trade_time": 1796033159832,
+        "sell_notional": 41.14,
+        "trade_count": 10
+      },
+      "time": 1796032800000
     }
   ],
   "source": "Hyperliquid public info API",

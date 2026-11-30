@@ -5,7 +5,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const MODEL_ROUND_TRIP_COST = 0.001;
 const RISK_PROFILE_STORAGE_KEY = "hype-lens-risk-profile-v1";
 const ALERT_DEFAULT_API_URL = "https://alerts.northinterval.com";
-const ALERT_ASSETS = Object.freeze(["HYPE", "ETH", "BTC"]);
+const ALERT_ASSETS = Object.freeze(["HYPE", "ETH", "BTC", "SKHYNIX"]);
 const DEFAULT_RISK_PROFILE = Object.freeze({
   equity: 17_000,
   marginAllocation: 4,

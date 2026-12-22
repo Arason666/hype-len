@@ -2,41 +2,6 @@
   "funding_history": [
     {
       "funding_rate": 1.25e-05,
-      "premium": -0.0002129102,
-      "time": 1782352800035
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": -0.0001421872,
-      "time": 1782356400010
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": -3.64474e-05,
-      "time": 1782360000019
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0002593569,
-      "time": 1782363600009
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0003240733,
-      "time": 1782367200044
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": 0.0001087739,
-      "time": 1782370800021
-    },
-    {
-      "funding_rate": 1.25e-05,
-      "premium": -0.0001542173,
-      "time": 1782374400066
-    },
-    {
-      "funding_rate": 1.25e-05,
       "premium": -0.000370397,
       "time": 1782378000009
     },
@@ -21599,38 +21564,48 @@
       "funding_rate": 1.25e-05,
       "premium": -0.0002331045,
       "time": 1797901200033
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -0.0002836686,
+      "time": 1797904800027
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -0.0001220338,
+      "time": 1797908400018
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -0.000144911,
+      "time": 1797912000016
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -9.81074e-05,
+      "time": 1797915600006
+    },
+    {
+      "funding_rate": 1.25e-05,
+      "premium": -0.0003602112,
+      "time": 1797919200001
+    },
+    {
+      "funding_rate": -6.6781e-06,
+      "premium": -0.0005534252,
+      "time": 1797922800028
+    },
+    {
+      "funding_rate": 1.24679e-05,
+      "premium": -0.0004002569,
+      "time": 1797926400018
     }
   ],
   "funding_retention_days": 180,
-  "generated_at": "2026-12-22T01:52:06Z",
+  "generated_at": "2026-12-22T08:20:38Z",
   "snapshot_interval_minutes": 15,
   "snapshot_retention_days": 60,
   "snapshots": [
-    {
-      "day_notional_volume": 394835196.3329503,
-      "funding": 9.8375e-06,
-      "impact_ask": 77.9923,
-      "impact_bid": 77.9846,
-      "mark_price": 77.96,
-      "mid_price": 77.9855,
-      "open_interest": 20773321.099999998,
-      "oracle_price": 77.9855,
-      "order_book": {
-        "ask_notional_top10": 51795.2,
-        "bid_notional_top10": 34838.25,
-        "imbalance": -0.195732,
-        "spread_bps": 0.1282
-      },
-      "premium": 0.0,
-      "recent_flow": {
-        "buy_notional": 19594.97,
-        "buy_share": 1.0,
-        "latest_trade_time": 1792734618347,
-        "sell_notional": 0.0,
-        "trade_count": 10
-      },
-      "time": 1792734300000
-    },
     {
       "day_notional_volume": 330481328.6240399,
       "funding": 1.25e-05,
@@ -26830,6 +26805,31 @@
         "trade_count": 10
       },
       "time": 1797903900000
+    },
+    {
+      "day_notional_volume": 227643196.36614007,
+      "funding": 1.25e-05,
+      "impact_ask": 63.8775,
+      "impact_bid": 63.868,
+      "mark_price": 63.8665,
+      "mid_price": 63.8685,
+      "open_interest": 19236846.359999996,
+      "oracle_price": 63.892,
+      "order_book": {
+        "ask_notional_top10": 1668.94,
+        "bid_notional_top10": 32957.48,
+        "imbalance": 0.903603,
+        "spread_bps": 0.1566
+      },
+      "premium": -0.0002269455,
+      "recent_flow": {
+        "buy_notional": 3424.2,
+        "buy_share": 0.996654,
+        "latest_trade_time": 1797927638118,
+        "sell_notional": 11.5,
+        "trade_count": 10
+      },
+      "time": 1797927300000
     }
   ],
   "source": "Hyperliquid public info API",
